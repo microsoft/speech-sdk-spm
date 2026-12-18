@@ -35,18 +35,18 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "MicrosoftCognitiveServicesSpeech-iOS",
-            url: "https://csspeechstorage.blob.core.windows.net/drop/1.53.1/MicrosoftCognitiveServicesSpeech-XCFramework-1.53.1.zip",
-            checksum: "19711152517bce630f083e3080e8703e4946cf5aaf29d793efcefbec60820226"
+            url: "https://csspeechstorage.blob.core.windows.net/drop/1.53.2/MicrosoftCognitiveServicesSpeech-XCFramework-1.53.2.zip",
+            checksum: "62903f68fb6ce9411a6121cadc7bc25a09b9d9b42c451bdc9ccafc3c5d19342a"
         ),
         .binaryTarget(
             name: "MicrosoftCognitiveServicesSpeech-macOS",
-            url: "https://csspeechstorage.blob.core.windows.net/drop/1.53.1/MicrosoftCognitiveServicesSpeech-MacOSXCFramework-1.53.1.zip",
-            checksum: "5d1c858ce135db215942ec4bb8281d0725a8668c4cf3dfbb30f0b3f980ac42e3"
+            url: "https://csspeechstorage.blob.core.windows.net/drop/1.53.2/MicrosoftCognitiveServicesSpeech-MacOSXCFramework-1.53.2.zip",
+            checksum: "eb9f6a55cd56cc3c3b79bc6edf2ad521c8a8ca2f13e2c33a6b362307e83f7778"
         ),
         .binaryTarget(
             name: "MicrosoftCognitiveServicesSpeechEmbedded-iOS",
-            url: "https://csspeechstorage.blob.core.windows.net/drop/1.53.1/MicrosoftCognitiveServicesSpeech-EmbeddedXCFramework-1.53.1.zip",
-            checksum: "6c685e10d068705225c6a4530757ff4b9f5756bd04d7f437876f68d41f9175dd"
+            url: "https://csspeechstorage.blob.core.windows.net/drop/1.53.2/MicrosoftCognitiveServicesSpeech-EmbeddedXCFramework-1.53.2.zip",
+            checksum: "8d8f6bfeee673adfa3cb6b5bb5339d3c65b031261350ebbd66a0475f211c7d74"
         )
     ]
 )
